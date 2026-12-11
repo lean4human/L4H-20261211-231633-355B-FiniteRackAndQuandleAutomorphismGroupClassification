@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-231633-355B-FiniteRackAndQuandleAutomorphismGroupClassification",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Classify the finite groups $G$ isomorphic to the full automorphism group of a finite rack, and separately classify those isomorphic to the full automorphism group of a finite quandle.\n\nThe Lean target gives an explicit finite test for both classifications. If $G$ has order $n$, enumerate the binary operation tables on $k$ elements for every $0le kle n^3 2^n$. A table passes the group test when its full group of operation-preserving permutations is isomorphic to $G$. Prove that $G$ has a finite rack realization exactly when a table passes the rack axioms and the group test, and that it has a finite quandle realization exactly when a table passes the quandle axioms and the group test.",
+          "title": "Militaru’s classification question on finite rack and quandle automorphism groups",
+          "value": "A finite test for each of the two classes of finite groups that can occur as full automorphism groups."
+        },
+        "zh": {
+          "statement": "分类所有与某个有限 rack 的全自同构群同构的有限群 $G$，并分别分类所有与某个有限 quandle 的全自同构群同构的有限群。\n\nLean 目标为两项分类给出明确的有限检验。设 $G$ 的阶为 $n$。对每个 $0\\le k\\le n^3 2^n$，枚举 $k$ 个元素上的二元运算表。若保持该表运算的所有置换构成的群与 $G$ 同构，则该表通过群同构检验。证明 $G$ 可由有限 rack 实现当且仅当有一张表满足 rack 公理且通过群同构检验，以及 $G$ 可由有限 quandle 实现当且仅当有一张表满足 quandle 公理且通过群同构检验。",
+          "title": "Militaru 关于有限 rack 与有限 quandle 自同构群的分类问题",
+          "value": "为能够作为有限 rack 或有限 quandle 的全自同构群出现的两类有限群分别提供有限检验。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Gigel Militaru"
+        ],
+        "locator": "Section Four, page sixteen, Question One",
+        "path": "README.md",
+        "prior_credit": "Gigel Militaru posed both classifications in Question One of his December 2026 preprint.",
+        "revision": "99108e87c7d016e4824c4125aae07a28ce7fbcdb",
+        "sha256": "60e59238949954591e7aaa50425a1ee982ee40b8c04f93380d0e56d3b9c7c5ad"
+      },
+      "state": "preparing",
+      "target_digest": "bb7c5ff1cd9956e6a1e429c74d9e4cc444ccd2a7d0fea63cb429c4e9b36b575a"
+    }
+  }
 }
