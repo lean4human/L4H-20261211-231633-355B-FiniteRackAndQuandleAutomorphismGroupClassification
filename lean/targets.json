@@ -24,6 +24,30 @@
           "value": "为能够作为有限 rack 或有限 quandle 的全自同构群出现的两类有限群分别提供有限检验。"
         }
       },
+      "review": {
+        "boundary_cases": "The trivial group is included. The zero-element table is allowed by the stated axioms and has trivial full automorphism group, which also occurs on a singleton quandle.",
+        "correspondence": {
+          "conclusion": "The registered Lean proposition asks for two equivalences, each between realization by some finite carrier and success of the corresponding bounded operation table test.",
+          "correspondence": "On each side the laws and the exact automorphism conditions agree. The forward direction requires a witness within the stated bound. The reverse direction uses the finite table itself as the witness. A concrete group table makes the test decidable by finite enumeration.",
+          "definitions": "The Introduction specifies full automorphism groups up to group isomorphism. Pages four and five specify right translations, right self-distributivity, idempotence and operation-preserving bijections.",
+          "hypotheses": "The input ranges over all finite groups. Realizing carriers are finite and carry arbitrary binary operations satisfying the corresponding axioms.",
+          "reviewer": "site-review-h-z7o3MkEzPaRDGihSamK36yoBK8JLPD12jFIZkA7fA",
+          "scope": "The two equivalences would decide membership for any finite group. A counterexample would refute the specified size criterion and leave other answers to the source classification question open. The second, third and fourth questions are separately numbered.",
+          "source_statement": "Question One on printed page sixteen expressly asks for separate classifications of finite groups represented by finite racks and by finite quandles."
+        },
+        "dependencies": "The frozen target imports Mathlib and defines both structures locally. The source uses the Introduction and the definitions on pages four and five. The bounded test is introduced in this formalization.",
+        "domains": "Groups, realizing carriers and permutations are type-level objects. The table cardinalities are natural numbers and include both endpoints of the bounded range.",
+        "evidence": {
+          "audit_sha256": "6bd88259976f7f867d2d5e53e37653a3ba9037eada6107ad94f87002e049383b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d369758c89bb78513e6736a2bbe233ef0d71c79d93cc01b54430c6aa5bf05004"
+        },
+        "nonvacuity": "The group order is positive and the search includes a singleton. The exact image condition requires every operation-preserving permutation to be accounted for.",
+        "preparer": "site-publication-08875c7bc7055d955756a1729651cf38fdf1895e",
+        "reviewer": "site-review-h-z7o3MkEzPaRDGihSamK36yoBK8JLPD12jFIZkA7fA",
+        "source_sha256": "a51987a95d62b283b56e239b060669f316dfe1694147580743585d9e2cb901fc",
+        "target_digest": "bb7c5ff1cd9956e6a1e429c74d9e4cc444ccd2a7d0fea63cb429c4e9b36b575a"
+      },
       "source": {
         "authors": [
           "Gigel Militaru"
@@ -34,7 +58,7 @@
         "revision": "08875c7bc7055d955756a1729651cf38fdf1895e",
         "sha256": "a51987a95d62b283b56e239b060669f316dfe1694147580743585d9e2cb901fc"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bb7c5ff1cd9956e6a1e429c74d9e4cc444ccd2a7d0fea63cb429c4e9b36b575a"
     }
   }
