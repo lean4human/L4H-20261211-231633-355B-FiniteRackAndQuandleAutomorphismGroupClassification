@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The group may be trivial. There is no positive lower bound on the size of a realizing carrier in the stated axioms.",
+      "clause": "finite-groups-and-carriers",
+      "conclusion": "The theorem concerns two membership tests for the same arbitrary group. Each test is compared to realization within its own class.",
+      "definitions": "The input is a group given by its multiplication structure and its finiteness instance. The determining order is the natural cardinality of the underlying type.",
+      "dependencies": "The scope comes from Question One and the definition of representation in the Introduction. The Lean encoding uses the group and finiteness classes.",
+      "hypotheses": "The only hypotheses on the input group are the group laws and finiteness. Realization additionally requires the corresponding structure on a finite carrier.",
+      "nonvacuity": "One-element groups and one-element structure carriers already give an instance of the question with genuine finite witnesses.",
+      "quantifiers": "The universal binder ranges over each finite group and the realization definition existentially binds a finite carrier and an operation for each kind.",
+      "scope_and_credit": "Gigel Militaru asks for the two classifications in his preprint. Questions Two and Three impose their own additional hypotheses on the input group.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definitions allow zero elements. A one-element carrier also realizes the trivial group, so that classification is independent of allowing the empty carrier.",
+      "clause": "finite-realization-carriers",
+      "conclusion": "The realization side permits any finite witness and the finite test side restricts the carrier size to the displayed bound.",
+      "definitions": "The predicate hasRealization combines carrier finiteness, the law for the specified structure kind, and the full automorphism group condition.",
+      "dependencies": "The carrier finiteness condition comes from both occurrences of finite in Militaru’s specification of the realizing structures.",
+      "hypotheses": "Every realizing carrier has an explicit finiteness assumption and must satisfy the appropriate laws with the same chosen operation.",
+      "nonvacuity": "The carrier and operation must jointly satisfy the exact automorphism group condition and the algebraic laws for the selected class.",
+      "quantifiers": "For each finite input group, each branch separately quantifies an existential carrier and a total binary operation on that carrier.",
+      "scope_and_credit": "The manuscript and Lean preserve the separate existential realizations in Militaru’s finite rack and finite quandle classifications.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On a singleton the unique right translation is the identity. On an empty carrier there is no right parameter.",
+      "clause": "right-translations",
+      "conclusion": "The displayed Lean conjunct gives the right translation condition. Right self-distributivity supplies the other conjunct of the rack definition.",
+      "definitions": "A right translation is the map taking a left argument to the operation value with the fixed right argument.",
+      "dependencies": "The English excerpt and the first conjunct of the Lean definition correspond to the right translation convention on printed page four.",
+      "hypotheses": "The operation is defined on every ordered pair of carrier elements, and each right translation is required to be bijective.",
+      "nonvacuity": "Being a bijection includes both one-to-one behavior and surjectivity, so a general binary table need not qualify.",
+      "quantifiers": "For each fixed right argument z from the carrier, the function ranges over all left arguments of the same carrier.",
+      "scope_and_credit": "The right-argument convention is the one specified in the original paper and used for both classification branches.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equation holds for the unique operation on a singleton and is universally quantified over an empty carrier if present.",
+      "clause": "right-self-distributivity",
+      "conclusion": "The translation of the product of two elements equals the product of their right translates for every fixed right argument.",
+      "definitions": "Each nested occurrence of the operation retains the argument order of the right self-distributive identity.",
+      "dependencies": "The manuscript and target both use the equality printed as equation one point three on page four of the paper.",
+      "hypotheses": "This is an axiom on the binary operation and is paired with bijectivity of all the right translations.",
+      "nonvacuity": "The equation is a separate substantive equation on arbitrary binary operation tables of larger cardinality.",
+      "quantifiers": "The equality is required for every ordered triple of elements from the same carrier, including repeated entries.",
+      "scope_and_credit": "The clause records Militaru's stated rack convention and supplies the same distributivity law in the quandle branch.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The singleton operation is idempotent and the universal idempotence condition permits the empty carrier.",
+      "clause": "quandle-idempotence",
+      "conclusion": "The additional equality requires each diagonal entry of the operation table to equal its argument.",
+      "definitions": "A quandle is represented by the rack definition conjoined with idempotence of the binary operation.",
+      "dependencies": "The clause relies on the first paragraph of printed page five and the immediately preceding rack definition in the target.",
+      "hypotheses": "The right translations must be bijective and the right self-distributive law holds because the rack predicate is included.",
+      "nonvacuity": "Idempotence is independently testable on all diagonal entries, which produces a distinct finite test for quandles.",
+      "quantifiers": "Every input element must satisfy the idempotence equality with itself, on the same carrier and operation as the rack.",
+      "scope_and_credit": "Question One expressly asks for quandles as a second class and this extra axiom records the distinction the author makes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On the empty or singleton carrier the permutation group is trivial, so only the trivial input group can pass the full image and injectivity condition.",
+      "clause": "full-automorphism-group",
+      "conclusion": "An element of the homomorphism image preserves the operation and every preserving permutation belongs to the image, establishing fullness.",
+      "definitions": "The action is an injective group homomorphism whose image equals the subgroup of all operation-preserving permutations. Corestricting it to that subgroup gives the required group isomorphism.",
+      "dependencies": "The Introduction defines representation by group isomorphism. The operation-preservation formula and automorphism subgroup appear on printed page four.",
+      "hypotheses": "The carrier operation is total, and every tested map is a permutation, hence already bijective.",
+      "nonvacuity": "Faithfulness by itself could permit an action with a proper image. The two-sided image test also checks surjectivity onto every automorphism.",
+      "quantifiers": "The target existentially quantifies a group homomorphism, checks every permutation, and checks operation preservation on every ordered pair.",
+      "scope_and_credit": "Both classifications concern full automorphism groups as defined in the original paper, and the choice of a homomorphism with controlled image is the Lean encoding.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower and upper endpoints are included via the finite type indexed by the successor of the bound. For the trivial group the bound is two.",
+      "clause": "group-order-size-bound",
+      "conclusion": "Both tests permit exactly the sizes from zero through the order-dependent bound. Every candidate table uses one size in that range.",
+      "definitions": "The bound is the group order cubed multiplied by two to the power of the group order. The search ranges over natural sizes up to and including the result.",
+      "dependencies": "The registered Lean uses the natural cardinality and natural number powers, with the next larger value as the index of the size type.",
+      "hypotheses": "The input is a group with a finite underlying type, so its natural cardinality is a positive integer.",
+      "nonvacuity": "The upper bound makes the candidate family finite and puts a substantive restriction on the existence of a passing table.",
+      "quantifiers": "For every finite group separately, the natural cardinality of its underlying type determines the common bound used by both tests.",
+      "scope_and_credit": "The size bound belongs to the registered formulation. Militaru’s Question One specifies the two classifications and leaves the method of answering them open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Sizes zero and the upper endpoint are included. Orders of groups are positive, so the singleton table can also be considered.",
+      "clause": "bounded-operation-test",
+      "conclusion": "Exhaustive table search is finite. Its status as a complete test is exactly what the two equivalences require the solver to establish.",
+      "definitions": "The bound is the cube of the input group order multiplied by two to the power of that order. The finite type representation turns this into an inclusive search range.",
+      "dependencies": "This clause uses the target's natural cardinality, bound, and finite type definitions, together with the preceding rack, quandle, and automorphism predicates.",
+      "hypotheses": "A candidate table must satisfy the appropriate structure laws and the full automorphism group test on its finite carrier.",
+      "nonvacuity": "Binary operation tables and permutations on any one size are finite families. With a concrete finite group table, the group isomorphism checks are finite as well.",
+      "quantifiers": "For each finite input group and each structure kind, the test asks for a natural size in the stated bound and an operation table on exactly that many elements.",
+      "scope_and_credit": "The finite enumeration is the registered way of giving a complete classification. Militaru asks for both classes on page sixteen, and the registration supplies the bound and the form of the test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The trivial group is covered by the same equivalence as every other finite group, with the singleton rack available in the test.",
+      "clause": "rack-classification-equivalence",
+      "conclusion": "From a rack realization one must obtain a passing bounded table. Conversely, a passing table supplies the finite rack witness directly.",
+      "definitions": "Both sides use the same rack laws and the same full group test. The bounded side represents its carrier by a finite ordinal.",
+      "dependencies": "This equivalence combines the unrestricted and bounded realization definitions with the rack and automorphism group predicates.",
+      "hypotheses": "Arbitrary realization assumes a finite carrier with a rack operation. Bounded realization also requires the specified size limit for its carrier.",
+      "nonvacuity": "The size restriction is a substantive forward proof obligation. Restating existence on an unbounded family of finite carriers would not yield this test.",
+      "quantifiers": "For each finite group the equivalence compares a finite rack of arbitrary size with a bounded-size rack operation table.",
+      "scope_and_credit": "The rack side is the first class in Militaru's Question One. Its finite size criterion comes from the formalization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty table is allowed by the written axioms, and the singleton quandle supplies a positive-size witness for the trivial group.",
+      "clause": "quandle-classification-equivalence",
+      "conclusion": "A quandle realization must yield a passing bounded idempotent operation table. A passing table directly gives a finite quandle witness.",
+      "definitions": "Both sides use the full automorphism group predicate and include the diagonal idempotence law required of every quandle.",
+      "dependencies": "The proof obligation uses the bounded realization definitions and the quandle predicate corresponding to printed page five.",
+      "hypotheses": "The existence side requires a finite quandle. The bounded side checks the same laws on a size in the stated finite range.",
+      "nonvacuity": "The conjunction requires this equivalence in addition to the rack equivalence, so proving just one branch leaves the target unresolved.",
+      "quantifiers": "For each finite group the second equivalence compares a finite quandle of arbitrary size with a bounded-size quandle operation table.",
+      "scope_and_credit": "This is the second class in Militaru's Question One. The specific size criterion is the formalization of that branch.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d369758c89bb78513e6736a2bbe233ef0d71c79d93cc01b54430c6aa5bf05004",
+  "repository": "lean4human/L4H-20261211-231633-355B-FiniteRackAndQuandleAutomorphismGroupClassification",
+  "reviewer_operation": "site-review-h-z7o3MkEzPaRDGihSamK36yoBK8JLPD12jFIZkA7fA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The review accounts for both classes asked about in Question One. Every finite input group and every finite realizing carrier are covered. The source definitions on pages four and five supply right translations, right self-distributivity, quandle idempotence and all operation-preserving bijections. The registered criterion supplements the original question with an explicit order-dependent bound and requires both directions for each class. The two languages express the same criterion, and the corrected English inequality renders both inclusive comparison signs.",
+  "source_digest": "a51987a95d62b283b56e239b060669f316dfe1694147580743585d9e2cb901fc",
+  "target_id": "proposition"
+}
